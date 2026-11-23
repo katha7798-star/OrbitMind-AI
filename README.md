@@ -84,3 +84,5 @@ OrbitMind AI – Smart Productivity & Study Assistant
 Developed by a team of four members.
 # OrbitMind-AI-Smart-Productivity-Study-Assistant
 OrbitMind AI – A Smart Productivity &amp; Study Assistant designed to help students organize their tasks, manage study schedules, and improve productivity.
+•README.md contains the project description, features, technology stack, folder structure, setup instructions (npm install, .env, database script), team members and weekly progress.
+•All four team members are added as collaborators and commit regularly; secrets are kept in .env files that are ignored by .gitignore.
